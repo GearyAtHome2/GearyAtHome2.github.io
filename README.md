@@ -134,6 +134,10 @@ We will notify you of material changes through:
 - An update notice when you open the App
 - Email (if you have provided one)
 
+## Account Deletion
+
+To request account or data deletion, please contact us at mgeary1994@gmail.com. We will process your request within 30 days.
+
 ## Contact Us
 
 - **Email**: mgeary1994@gmail.com
